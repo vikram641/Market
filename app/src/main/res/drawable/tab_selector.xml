@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Selected Dot -->
+    <item android:state_selected="true">
+        <shape android:shape="oval"
+            android:useLevel="false"
+            android:innerRadius="5dp">
+<!--            <size android:width="12dp" android:height="12dp"/>-->
+            <solid android:color="@color/highlight_text_color_red"/>
+
+
+        </shape>
+    </item>
+
+    <!-- Unselected Dot -->
+    <item>
+        <shape android:shape="oval"
+            android:thickness="2dp"
+            android:innerRadius="3dp"
+            android:useLevel="false">
+
+            <solid android:color="@color/noteColor6"/>
+        </shape>
+    </item>
+
+</selector>

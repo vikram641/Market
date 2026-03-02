@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200"
+    tools:ignore="ExtraText">
+
+    <!-- Background Square -->
+    <path
+        android:fillColor="#20FFFFFF"
+    android:pathData="M0,0h200v200h-200z"/>
+
+    <!-- Circle -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M100,30a70,70 0 1,1 0,140a70,70 0 1,1 0,-140z"/>
+
+    <!-- Music Note -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M120,60v60.5c-2.5,-1.9 -5.6,-3 -9,-3 -7.7,0 -14,6.3 -14,14s6.3,14 14,14 14,-6.3 14,-14V83h20V60h-25z"/>
+</vector>
